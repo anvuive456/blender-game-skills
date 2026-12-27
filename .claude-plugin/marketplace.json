@@ -1,0 +1,11 @@
+{
+  "name": "blender-game-skills",
+  "owner": { "name": "anvuive456" },
+  "plugins": [
+    {
+      "name": "blender-game-skills",
+      "source": "./",
+      "description": "Dựng nhân vật game bằng Blender Python: model, texture, rig, animation, xuất glTF sang Bevy."
+    }
+  ]
+}

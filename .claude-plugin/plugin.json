@@ -1,0 +1,8 @@
+{
+  "name": "blender-game-skills",
+  "description": "Dựng nhân vật game bằng Blender Python: model, texture, rig, animation, xuất glTF sang Bevy. Build stylized game characters with headless Blender.",
+  "version": "0.1.0",
+  "author": { "name": "anvuive456" },
+  "repository": "https://github.com/anvuive456/blender-game-skills",
+  "license": "MIT"
+}
